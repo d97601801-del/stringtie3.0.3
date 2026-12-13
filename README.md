@@ -1,0 +1,1 @@
+# stringtie3.0.3
