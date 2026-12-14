@@ -8,7 +8,7 @@ LABEL org.opencontainers.image.title="mm-lr-benchmark/stringtie" \
 
 COPY run_stringtie_drna.sh /usr/local/bin/run_stringtie_drna.sh
 RUN chmod +x /usr/local/bin/run_stringtie_drna.sh
-ENV MM_IMAGE_TAG="mm-lr-benchmark/stringtie:3.0.3-drna1"
+ENV MM_IMAGE_TAG="dally111/stringtie:3.0.3"
 
 LABEL org.opencontainers.image.title="stringtie" org.opencontainers.image.version="3.0.3"
 ENTRYPOINT ["stringtie"]
